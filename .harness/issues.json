@@ -1,0 +1,14 @@
+[
+  {
+    "issue_number": 1,
+    "title": "Analyse requirements for Larkspur Pantry (1.0.0)",
+    "body": "Synthesize mold (7 rules) and 28 tool schemas.",
+    "stage": "analyse",
+    "run_id": "01a28f67-3883-7064-ba59-8cb7cdc6085b",
+    "status": "closed",
+    "url": "https://github.com/robel-delivery-bot/larkspur-pantry-prod-e0dd378c-01a28f67-388/issues/1",
+    "created_at": "2026-12-19T17:44:40.671011+00:00",
+    "closed_at": "2026-12-19T17:44:41.291568+00:00",
+    "commit_sha": "524f704e9048cc00079a99f15e9bf43a44746dbc"
+  }
+]
