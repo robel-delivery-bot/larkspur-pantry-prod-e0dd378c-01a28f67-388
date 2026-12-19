@@ -10,5 +10,17 @@
     "created_at": "2026-12-19T17:44:40.671011+00:00",
     "closed_at": "2026-12-19T17:44:41.291568+00:00",
     "commit_sha": "524f704e9048cc00079a99f15e9bf43a44746dbc"
+  },
+  {
+    "issue_number": 2,
+    "title": "Plan deterministic engine & safety checks (1.0.0)",
+    "body": "Separate deterministic app_shell + product_state.db from generated domain_engine.py.",
+    "stage": "plan",
+    "run_id": "01a28f67-3883-7064-ba59-8cb7cdc6085b",
+    "status": "closed",
+    "url": "https://github.com/robel-delivery-bot/larkspur-pantry-prod-e0dd378c-01a28f67-388/issues/2",
+    "created_at": "2026-12-19T17:44:47.041292+00:00",
+    "closed_at": "2026-12-19T17:44:47.572714+00:00",
+    "commit_sha": "2403b80e35e6aa64460a49ca1e9f6571f8723270"
   }
 ]
